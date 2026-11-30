@@ -1,4 +1,11 @@
-# v0.3.1
+# Next
++
++1. [](#bugfix)
++    * Admin Next panel: accepting a suggestion now uses the documented editor event bridge. This routes the replacement to the primary article editor, preserves page-editor state and auto-save, and works with CodeMirror, editor-pro, and collaborative editing.
++2. [](#improved)
++    * Clarified that Grav 2 automatically maps the plugin's `admin` dependency to Admin2, while the shared blueprint keeps classic Admin support on Grav 1.7/1.8.
++
++# v0.3.1
 ## 2026-06-24
 
 1. [](#bugfix)

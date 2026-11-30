@@ -16,6 +16,9 @@ license: MIT
 
 dependencies:
   - { name: grav, version: '>=1.7.0' }
+  # Grav 2 remaps this legacy requirement to Admin2 while keeping classic Admin
+  # installed for Grav 1.7/1.8 sites. Do not add Admin2/API here: they do not
+  # exist on the supported classic-Grav versions.
   - { name: admin, version: '>=1.10.0' }
 
 # Grav major versions this plugin has been tested against. GPM and the Grav 2.0

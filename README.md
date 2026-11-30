@@ -40,6 +40,8 @@ git clone https://github.com/jonata/grav-plugin-smart-interlinker.git smart-inte
 
 Or download a zip from [the releases page](https://github.com/jonata/grav-plugin-smart-interlinker/releases) and extract it into `user/plugins/smart-interlinker/`.
 
+On **Grav 2**, GPM automatically maps the plugin's `admin` dependency to **Admin2**. It therefore installs Admin2 when needed; no manual dependency change is required.
+
 Then enable it:
 
 ```yaml
